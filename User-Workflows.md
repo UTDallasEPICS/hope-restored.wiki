@@ -1,6 +1,8 @@
 # Welcome to the hope-restored wiki!:
 
-[[Inventory Staff]]\n
-[[Public User]]\n
+[[Inventory Staff]]
+
+[[Public User]]
+
 [[Resource Management Staff]]\n
 
