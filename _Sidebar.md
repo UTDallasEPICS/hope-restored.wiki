@@ -1,1 +1,1 @@
-- Home
+- [Home](https://github.com/UTDallasEPICS/hope-restored/wiki)
