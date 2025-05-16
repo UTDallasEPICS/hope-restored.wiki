@@ -6,3 +6,4 @@
   - TODO Workflows
 - 🏗️ [[Project Structure]]
 - 🐛 [[Troubleshooting]]
+- 📄 [README](https://github.com/UTDallasEPICS/hope-restored/tree/CombiningRepos?tab=readme-ov-file#hope-restored-community-information--inventory-tracking)
