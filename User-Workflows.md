@@ -1,4 +1,4 @@
-# Welcome to the hope-restored wiki!:
+# User Workflows:
 
 [[Inventory Staff]]
 
