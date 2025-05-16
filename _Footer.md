@@ -1,1 +1,0 @@
-Use the sidebar to navigate to specific sections of the project.
