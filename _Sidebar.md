@@ -1,9 +1,8 @@
 - [🏠 Home](https://github.com/UTDallasEPICS/hope-restored/wiki)
-- 🔀 Workflows
-  - 🛡️Admin App
-    - [📊 Inventory Tracking Workflow](https://github.com/UTDallasEPICS/hope-restored/wiki/Inventory-Staff)
-    - [ℹ️ Community Information Workflow](https://github.com/UTDallasEPICS/hope-restored/wiki/Managing-Community-Resources)
-  - 👥 Public View
-    - TODO
-- [[Project Structure]]
-- [[Troubleshooting]]
+- 🛡️Admin App
+  - [📊 Inventory Tracking Workflow](https://github.com/UTDallasEPICS/hope-restored/wiki/Inventory-Staff)
+  - [ℹ️ Community Information Workflow](https://github.com/UTDallasEPICS/hope-restored/wiki/Managing-Community-Resources)
+- 👥 Public View
+  - TODO Workflows
+- 🏗️ [[Project Structure]]
+- 🐛 [[Troubleshooting]]
