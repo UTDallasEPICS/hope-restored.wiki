@@ -1,6 +1,6 @@
 # 📚 McKinney Library Foundation Project Wiki
 
-# Welcome to the official documentation for the **Hope Restored Missions** (*Community Information* and *Inventory Tracking*) project!
+### Welcome to the official documentation for the **Hope Restored Missions** (*Community Information* and *Inventory Tracking*) project!
 
 This wiki provides detailed guidance for developers and contributors, including:
 
