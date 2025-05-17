@@ -16,4 +16,4 @@
    - Relevance (calculated using some formula based on filters and user profile) ``[not yet implemented]``
 5. Users can flip through multiple pages of resources
 6. Users can view resources on a map ``[not yet implemented]``
-7. Users can mark resources as out of date (if signed into a profile) ``[not yet implemented]]``
+7. Users can mark resources as out-of-date (if signed into a profile) ``[not yet implemented]]``
