@@ -1,11 +1,15 @@
 - 🏠 [Home](https://github.com/UTDallasEPICS/hope-restored/wiki)
 - 🛡️ Admin App
   - 🎭 [Roles and Categories](https://github.com/UTDallasEPICS/hope-restored/wiki/Roles-and-Permissions)
-  - 🔀 [[Admin App Workflow]]
+  - 🔀 [Admin App Workflow](https://github.com/UTDallasEPICS/hope-restored/wiki/Workflow#workflow-staff-login-and-session)
   - 📊 [Inventory Tracking Workflow](https://github.com/UTDallasEPICS/hope-restored/wiki/Workflow#workflow-inventory-intake)
   - ℹ️ [Community Information Workflow](https://github.com/UTDallasEPICS/hope-restored/wiki/Workflow#workflow-inventory-intake)
-- 👥 Public View
-  - [User Workflow](https://github.com/UTDallasEPICS/hope-restored/wiki/Workflow#workflow-inventory-intake)
-- 🏗️ [[Project Structure]]
+- 🏗️ [Third Party Integrations]
+  - [Integrations Overview](https://github.com/UTDallasEPICS/hope-restored/wiki/Integrations#integrations-overview)
+  - [Integration: Better Auth](https://github.com/UTDallasEPICS/hope-restored/wiki/Integrations#integration-better-auth)
+  - [Integration: SMTP Email (Nodemailer)](https://github.com/UTDallasEPICS/hope-restored/wiki/Integrations#integration-smtp-email)
+  - [Integration: Prisma + SQLite](https://github.com/UTDallasEPICS/hope-restored/wiki/Integrations#integration-prisma-sqlite)
+  - [Integration: Font Awesome](https://github.com/UTDallasEPICS/hope-restored/wiki/Integrations#integration-font-awesome)
+  - [Integration: ParadeDB Search](https://github.com/UTDallasEPICS/hope-restored/wiki/Integrations#integration-paradedb-search-verify-in-deploy)
 - 🐛 [[Troubleshooting]]
 - 📄 [README](https://github.com/UTDallasEPICS/hope-restored/tree/CombiningRepos?tab=readme-ov-file#)
