@@ -1,8 +1,8 @@
 - 🏠 [Home](https://github.com/UTDallasEPICS/hope-restored/wiki)
 - Admin App
   - [Roles and Categories](https://github.com/UTDallasEPICS/hope-restored/wiki/Roles-and-Permissions)
-  - [Admin App Workflow](https://github.com/UTDallasEPICS/hope-restored/wiki/Workflow#workflow-staff-login-and-session)
-  - Overall Workflows
+  - [Admin App Workflow](https://github.com/UTDallasEPICS/hope-restored/wiki/Admin-Workflow)
+  - [Overall Workflows](https://github.com/UTDallasEPICS/hope-restored/wiki/Workflow)
   - [Inventory Tracking Workflow](https://github.com/UTDallasEPICS/hope-restored/wiki/Workflow#workflow-inventory-intake)
   - [Community Information Workflow](https://github.com/UTDallasEPICS/hope-restored/wiki/Workflow#workflow-inventory-intake)
 - Third Party Integrations
