@@ -52,3 +52,15 @@ Email checked against environment variables:
 - BETTER_AUTH_STAFF_EMAILS
 
 Role assigned accordingly
+
+5. Session Created
+
+Session token generated
+Stored securely in HTTP-only cookie
+User agent and IP address recorded
+
+
+6. User Redirected to Dashboard
+
+Authenticated user sees appropriate dashboard
+Role determines which pages are visible
