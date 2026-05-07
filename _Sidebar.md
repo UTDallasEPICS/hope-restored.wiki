@@ -1,10 +1,11 @@
 - 🏠 [Home](https://github.com/UTDallasEPICS/hope-restored/wiki)
-- 🛡️ Admin App
-  - 🎭 [Roles and Categories](https://github.com/UTDallasEPICS/hope-restored/wiki/Roles-and-Permissions)
-  - 🔀 [Admin App Workflow](https://github.com/UTDallasEPICS/hope-restored/wiki/Workflow#workflow-staff-login-and-session)
-  - 📊 [Inventory Tracking Workflow](https://github.com/UTDallasEPICS/hope-restored/wiki/Workflow#workflow-inventory-intake)
-  - ℹ️ [Community Information Workflow](https://github.com/UTDallasEPICS/hope-restored/wiki/Workflow#workflow-inventory-intake)
-- 🏗️ [Third Party Integrations]
+- Admin App
+  - [Roles and Categories](https://github.com/UTDallasEPICS/hope-restored/wiki/Roles-and-Permissions)
+  - [Admin App Workflow](https://github.com/UTDallasEPICS/hope-restored/wiki/Workflow#workflow-staff-login-and-session)
+  - Overall Workflows
+  - [Inventory Tracking Workflow](https://github.com/UTDallasEPICS/hope-restored/wiki/Workflow#workflow-inventory-intake)
+  - [Community Information Workflow](https://github.com/UTDallasEPICS/hope-restored/wiki/Workflow#workflow-inventory-intake)
+- Third Party Integrations
   - [Integrations Overview](https://github.com/UTDallasEPICS/hope-restored/wiki/Integrations#integrations-overview)
   - [Integration: Better Auth](https://github.com/UTDallasEPICS/hope-restored/wiki/Integrations#integration-better-auth)
   - [Integration: SMTP Email (Nodemailer)](https://github.com/UTDallasEPICS/hope-restored/wiki/Integrations#integration-smtp-email)
