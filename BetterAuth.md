@@ -23,3 +23,32 @@ Session Management
 - Session tokens stored securely
 - Automatic session expiration
 - Support for multiple concurrent sessions
+
+
+1. User Visits Login Page
+
+User navigates to http://localhost:3000
+Page redirects to: /api/auth/login
+
+
+2. User Submits Credentials
+
+Email: user@example.org
+Password: (secure)
+
+Sent to: POST /api/auth/login
+
+
+3. Better Auth Validates Credentials
+
+Checks email/password against database
+Verifies password hash
+
+
+4. Role Assignment
+
+Email checked against environment variables:
+- BETTER_AUTH_ADMIN_EMAILS
+- BETTER_AUTH_STAFF_EMAILS
+
+Role assigned accordingly
