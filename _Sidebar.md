@@ -2,11 +2,10 @@
 - 🛡️ Admin App
   - 🎭 [[Roles and Categories]]
   - 🔀 [[Admin App Workflow]]
-  - 📊 [Inventory Tracking Workflow](https://github.com/UTDallasEPICS/hope-restored/wiki/Workflow)
-  - ℹ️ [Community Information Workflow](https://github.com/UTDallasEPICS/hope-restored/wiki/Workflow)
+  - 📊 [Inventory Tracking Workflow](https://github.com/UTDallasEPICS/hope-restored/wiki/Workflow#workflow-inventory-intake)
+  - ℹ️ [Community Information Workflow](https://github.com/UTDallasEPICS/hope-restored/wiki/Workflow#workflow-inventory-intake)
 - 👥 Public View
-  - [[User Workflow](https://github.com/UTDallasEPICS/hope-restored/wiki/Workflow)]
-  - [[Outside Organizations Workflow](https://github.com/UTDallasEPICS/hope-restored/wiki/Workflow)]
+  - [User Workflow](https://github.com/UTDallasEPICS/hope-restored/wiki/Workflow#workflow-inventory-intake)
 - 🏗️ [[Project Structure]]
 - 🐛 [[Troubleshooting]]
 - 📄 [README](https://github.com/UTDallasEPICS/hope-restored/tree/CombiningRepos?tab=readme-ov-file#)
