@@ -1,6 +1,6 @@
 - 🏠 [Home](https://github.com/UTDallasEPICS/hope-restored/wiki)
 - 🛡️ Admin App
-  - 🎭 [[Roles and Categories]]
+  - 🎭 [Roles and Categories](https://github.com/UTDallasEPICS/hope-restored/wiki/Roles-and-Permissions)
   - 🔀 [[Admin App Workflow]]
   - 📊 [Inventory Tracking Workflow](https://github.com/UTDallasEPICS/hope-restored/wiki/Workflow#workflow-inventory-intake)
   - ℹ️ [Community Information Workflow](https://github.com/UTDallasEPICS/hope-restored/wiki/Workflow#workflow-inventory-intake)
